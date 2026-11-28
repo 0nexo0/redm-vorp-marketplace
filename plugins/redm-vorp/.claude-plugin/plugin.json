@@ -1,0 +1,7 @@
+{
+  "name": "redm-vorp",
+  "version": "1.0.0",
+  "description": "RedM (RDR2 roleplay) + VORP framework dev kit: scoped reference sources, Context7, codebase mapper, changelog guard, debug/test commands.",
+  "author": { "name": "RedM VORP Team" },
+  "keywords": ["redm", "rdr2", "vorp", "lua", "fivem", "cfx"]
+}

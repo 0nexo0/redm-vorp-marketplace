@@ -1,0 +1,11 @@
+{
+  "name": "redm-vorp-marketplace",
+  "owner": { "name": "RedM VORP Team" },
+  "plugins": [
+    {
+      "name": "redm-vorp",
+      "source": "./plugins/redm-vorp",
+      "description": "Zero-hallucination RedM/VORP development: codebase map, verified APIs (Context7 + official refs), debug/test workflow, enforced CHANGELOG."
+    }
+  ]
+}
